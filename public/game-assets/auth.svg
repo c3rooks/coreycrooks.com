@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Authentication">
+  <defs>
+    <linearGradient id="authLock" x1="20" y1="38" x2="76" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#132840"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="authShackle" x1="33" y1="12" x2="63" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#007aff"/>
+      <stop offset="1" stop-color="#004499"/>
+    </linearGradient>
+    <linearGradient id="authGlow" x1="48" y1="36" x2="48" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b87ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#0b87ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="17" y="38" width="62" height="48" rx="10" fill="url(#authGlow)"/>
+  <rect x="20" y="40" width="56" height="42" rx="8" fill="url(#authLock)" stroke="#b9dcff" stroke-width="3.5"/>
+  <path fill="none" stroke="url(#authShackle)" stroke-width="6" stroke-linecap="round" d="M33 40V28c0-10 6-17 15-17s15 7 15 17v12"/>
+  <circle cx="48" cy="58" r="8" fill="#007aff"/>
+  <circle cx="48" cy="58" r="4.5" fill="#ffffff"/>
+  <path fill="#ffffff" d="M46 62h4v10h-4z" opacity=".9"/>
+  <rect x="26" y="44" width="44" height="3" rx="1.5" fill="#007aff" opacity=".25"/>
+</svg>

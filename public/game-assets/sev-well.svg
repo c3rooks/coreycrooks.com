@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Sev-1 incident gravity well">
+  <defs>
+    <radialGradient id="portalVoid" cx="48" cy="48" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.22" stop-color="#030208"/>
+      <stop offset="0.42" stop-color="#0c0618"/>
+      <stop offset="0.62" stop-color="#1a0a32"/>
+      <stop offset="0.78" stop-color="#2d1248"/>
+      <stop offset="0.92" stop-color="#401858"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="portalRim" cx="48" cy="48" r="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#4a1a6e" stop-opacity="0.55"/>
+      <stop offset="0.85" stop-color="#7b2cbf" stop-opacity="0.45"/>
+      <stop offset="0.94" stop-color="#b9dcff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accretion" x1="12" y1="12" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d92d20" stop-opacity="0.75"/>
+      <stop offset="0.35" stop-color="#7b2cbf" stop-opacity="0.5"/>
+      <stop offset="0.65" stop-color="#007aff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#portalVoid)"/>
+  <circle cx="48" cy="48" r="44" fill="none" stroke="url(#accretion)" stroke-width="10" opacity="0.55"/>
+  <circle cx="48" cy="48" r="40" fill="url(#portalRim)"/>
+  <ellipse cx="48" cy="48" rx="38" ry="14" fill="none" stroke="#b9dcff" stroke-opacity="0.2" stroke-width="1.5" transform="rotate(-28 48 48)"/>
+  <ellipse cx="48" cy="48" rx="38" ry="14" fill="none" stroke="#b9dcff" stroke-opacity="0.15" stroke-width="1.2" transform="rotate(38 48 48)"/>
+  <circle cx="48" cy="48" r="22" fill="#000000"/>
+  <circle cx="48" cy="48" r="18" fill="#010002" stroke="#1a0a22" stroke-width="1"/>
+  <circle cx="44" cy="44" r="3" fill="#1a1030" opacity="0.6"/>
+</svg>

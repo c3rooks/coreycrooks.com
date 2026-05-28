@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Legacy system">
+  <defs>
+    <linearGradient id="legacyBody" x1="18" y1="16" x2="78" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3a0e0e"/>
+      <stop offset="1" stop-color="#1a0606"/>
+    </linearGradient>
+    <linearGradient id="legacyGlow" x1="48" y1="10" x2="48" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d92d20" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#d92d20" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="14" width="64" height="68" rx="8" fill="url(#legacyGlow)" transform="rotate(-10 48 48)"/>
+  <rect x="18" y="16" width="60" height="64" rx="7" fill="url(#legacyBody)" stroke="#d92d20" stroke-width="3.5" transform="rotate(-10 48 48)"/>
+  <rect x="28" y="30" width="36" height="7" rx="2" fill="#ffffff" opacity=".75"/>
+  <rect x="28" y="42" width="36" height="7" rx="2" fill="#ffffff" opacity=".55"/>
+  <rect x="28" y="54" width="28" height="7" rx="2" fill="#ffffff" opacity=".35"/>
+  <circle cx="68" cy="34" r="4" fill="#ff8a80"/>
+  <circle cx="68" cy="46" r="4" fill="#ff8a80" opacity=".8"/>
+  <circle cx="68" cy="58" r="4" fill="#ff8a80" opacity=".6"/>
+  <path fill="none" stroke="#d92d20" stroke-linecap="round" stroke-width="2" opacity=".5" d="M24 70l6-4 4 3 5-5 4 2 5-4"/>
+  <path fill="none" stroke="#ff8a80" stroke-linecap="round" stroke-width="2.5" d="M60 66l4-3 3 2 4-4" opacity=".6"/>
+</svg>

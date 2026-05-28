@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://coreycrooks.com/</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://coreycrooks.com/profile/og-image.jpg</image:loc>
+      <image:title>Corey Crooks - Commercial Software Developer</image:title>
+      <image:caption>Portfolio social preview for Corey Crooks</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://coreycrooks.com/profile/corey-crooks.jpg</image:loc>
+      <image:title>Corey Crooks profile portrait</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://coreycrooks.com/showcases</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://coreycrooks.com/showcases/spire-vault/og.png</image:loc>
+      <image:title>Spire Vault project showcase</image:title>
+      <image:caption>Spire Vault case study preview for Corey Crooks</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://coreycrooks.com/showcases/spire-vault</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://coreycrooks.com/showcases/spire-vault/og.png</image:loc>
+      <image:title>Spire Vault Case Study</image:title>
+      <image:caption>Open-source Slay the Spire 2 companion app case study</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://coreycrooks.com/showcases/stringhands</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://coreycrooks.com/project-images/hygromount.jpg</image:loc>
+      <image:title>StringHands HygroMount Case Study</image:title>
+      <image:caption>Founder-led product launch case study for Corey Crooks</image:caption>
+    </image:image>
+  </url>
+</urlset>

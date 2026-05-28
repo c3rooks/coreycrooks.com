@@ -1,0 +1,6 @@
+# https://coreycrooks.com/robots.txt
+User-agent: *
+Allow: /
+Disallow: /traffic/
+
+Sitemap: https://coreycrooks.com/sitemap.xml

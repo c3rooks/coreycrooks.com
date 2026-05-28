@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Database">
+  <defs>
+    <linearGradient id="dataBody" x1="18" y1="14" x2="78" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#132840"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="dataGlow" x1="48" y1="10" x2="48" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b87ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#0b87ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="48" cy="24" rx="34" ry="16" fill="url(#dataGlow)"/>
+  <ellipse cx="48" cy="24" rx="30" ry="13" fill="url(#dataBody)" stroke="#b9dcff" stroke-width="3.5"/>
+  <path fill="url(#dataBody)" stroke="#b9dcff" stroke-width="3.5" d="M18 24v44c0 7 13 13 30 13s30-6 30-13V24"/>
+  <ellipse cx="48" cy="24" rx="22" ry="7" fill="#007aff" opacity=".3"/>
+  <path fill="none" stroke="#007aff" stroke-width="3" d="M18 42c0 7 13 13 30 13s30-6 30-13"/>
+  <path fill="none" stroke="#b9dcff" stroke-width="2.5" opacity=".6" d="M18 56c0 7 13 13 30 13s30-6 30-13"/>
+  <path fill="none" stroke="#ffffff" stroke-width="2.5" d="M18 68c0 7 13 13 30 13s30-6 30-13"/>
+  <circle cx="62" cy="38" r="3" fill="#007aff"/>
+  <circle cx="62" cy="52" r="2.5" fill="#b9dcff" opacity=".6"/>
+  <circle cx="34" cy="65" r="2" fill="#b9dcff" opacity=".4"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Launch">
+  <defs>
+    <linearGradient id="rocketBody" x1="36" y1="10" x2="68" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a3352"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="rocketFlame" x1="40" y1="68" x2="48" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6633"/>
+      <stop offset=".5" stop-color="#d92d20"/>
+      <stop offset="1" stop-color="#d92d20" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rocketGlow" x1="48" y1="8" x2="48" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b87ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#0b87ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#rocketFlame)" d="M38 72c-4 12 0 18 10 18s14-6 10-18z"/>
+  <path fill="url(#rocketGlow)" d="M50 8c20 10 28 28 26 50L54 80 30 70l10-26c2-14 6-26 10-36z"/>
+  <path fill="url(#rocketBody)" stroke="#b9dcff" stroke-width="3.5" d="M50 12c17 8 25 24 23 44L52 76 30 68l10-24c2-12 6-22 10-32z"/>
+  <circle cx="53" cy="35" r="8" fill="#007aff"/>
+  <circle cx="53" cy="35" r="4.5" fill="#ffffff"/>
+  <path fill="#d92d20" d="M34 66l-12 16 20-9z"/>
+  <path fill="#007aff" d="M72 53l10 5-12 9z" opacity=".8"/>
+  <path fill="#007aff" d="M38 42l-12-5 4 16z" opacity=".8"/>
+  <path fill="#ff9966" opacity=".6" d="M42 72c-2 6 0 10 6 10s8-4 6-10z"/>
+</svg>
